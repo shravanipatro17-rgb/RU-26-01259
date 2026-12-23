@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Calculator</title></head>
+<body>
+    <h1>Simple Calculator</h1>
+    <label>Number 1: <input type="number" id="num1"></label><br><br>
+    <label>Number 2: <input type="number" id="num2"></label><br><br>
+    <button id="addBtn">Add +</button>
+    <button id="subBtn">Subtract -</button>
+    <button id="mulBtn">Multiply ×</button>
+    <button id="divBtn">Divide ÷</button>
+    <h2 id="result">Result: </h2>
+
+    <script>
+        function getNumbers() {
+            return [parseFloat(document.getElementById("num1").value), parseFloat(document.getElementById("num2").value)];
+        }
+        function add() { 
+          let [a,b] = getNumbers(); document.getElementById("result").innerText = "Result: " + (a+b);
+        }
+        function subtract() {
+          let [a,b] = getNumbers(); document.getElementById("result").innerText = "Result: " + (a-b);
+        }
+        function multiply() { 
+          let [a,b] = getNumbers(); document.getElementById("result").innerText = "Result: " + (a*b);
+        }
+        function divide() {
+            let [a,b] = getNumbers();
+            if (b === 0) { document.getElementById("result").innerText = "Result: Cannot divide by zero!";
+                         }
+            else { 
+              document.getElementById("result").innerText = "Result: " + (a/b); 
+            }
+        }
+        document.getElementById("addBtn").addEventListener("click", add);
+        document.getElementById("subBtn").addEventListener("click", subtract);
+        document.getElementById("mulBtn").addEventListener("click", multiply);
+        document.getElementById("divBtn").addEventListener("click", divide);
+    </script>
+</body>
+</html>
