@@ -7,7 +7,14 @@
 </head>
 <body>
 <h1>Shravani Patro</h1>
-<p>Hello! My name is <b>Shravani Patro</b>. I am a student at <i>Rungta International Skills University, Bhilai</i>.
-I am learning <u>Web Development - HTML, CSS and JavaScript</u>.</p><h2>Educational Qualifications</h2><ol><li>10th - Secondary Education</li><li>12th - Higher Secondary Education</li><li>Pursuing - Rungta International Skills University, Bhilai</li></ol><p><b>Skills:</b> HTML, CSS, JavaScript</p>
+<p>Hello! My name is <b>Shravani Patro</b>.
+I am a student at <i>Rungta International Skills University, Bhilai</i>.
+I am learning <u>Web Development - HTML, CSS and JavaScript</u>.</p>
+<h2>Educational Qualifications</h2>
+<ol>
+<li>10th - Secondary Education</li>
+<li>12th - Higher Secondary Education</li>
+<li>Pursuing - Rungta International Skills University, Bhilai</li>
+</ol><p><b>Skills:</b> HTML, CSS, JavaScript</p>
 </body>
 </html>
