@@ -1,0 +1,35 @@
+{
+  "name": "Shravani patro",
+  "title": "Web Developer | B.Tech CSE Student",
+  "rollNumber": "RU-26-01259",
+  "about": "I am a B.Tech Computer Science and Engineering student at Rungta International Skills University, Bhilai, passionate about designing responsive websites and solving real-world problems with code.",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science & Engineering",
+      "institution": "Rungta International Skills University, Bhilai",
+      "year": "2026"
+    },
+    {
+      "degree": "Higher Secondary (12th)",
+      "institution": "Dav public school acc jamul",
+      "year": "2026"
+    },
+    {
+      "degree": "Secondary School (10th)",
+      "institution": "Dav public school acc jamul",
+      "year": "2024"
+    }
+  ],
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Git & GitHub",
+    "Responsive Design"
+  ],
+  "contact": {
+    "email": "shravani.patro@rungta.org",
+    "github": "https://github.com/Shravani17",
+    "githubUsername": "Shravani17"
+  }
+}
